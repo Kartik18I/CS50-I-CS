@@ -2,7 +2,7 @@
 
 ![Course](https://img.shields.io/badge/Harvard-CS50x%202026-red)
 ![Language](https://img.shields.io/badge/Language-C%20%7C%20Python%20%7C%20SQL-blue)
-![Progress](https://img.shields.io/badge/Progress-Week%206%20Completed-brightgreen)
+![Progress](https://img.shields.io/badge/Progress-Week%207%20Completed-brightgreen)
 
 ## About
 
@@ -25,7 +25,7 @@ My goal is to develop a strong foundation in Computer Science, Software Engineer
 | Week 4 | Memory | ✅ Completed |
 | Week 5 | Data Structures | ✅ Completed |
 | Week 6 | Python | ✅ Completed |
-| Week 7 | SQL | ⬜ Pending |
+| Week 7 | SQL | ✅ Completed |
 | Week 8 | HTML, CSS, JavaScript | ⬜ Pending |
 | Week 9 | Flask | ⬜ Pending |
 | Final Project | Capstone Project | ⬜ Pending |
@@ -100,30 +100,38 @@ CS50-I-CS/
 ├── Week 6/
 │   ├── credit/
 │   │   └── credit.py
-│   │
 │   ├── dna/
 │   │   ├── databases/
-│   │   │   ├── large.csv
-│   │   │   └── small.csv
 │   │   ├── sequences/
-│   │   │   └── DNA sequence text files
 │   │   └── dna.py
-│   │
 │   ├── hello/
 │   │   └── hello.py
-│   │
 │   ├── mario-more/
 │   │   └── mario.py
-│   │
 │   └── readability/
 │       └── readability.py
 │
 ├── Week 7/
+│   ├── songs/
+│   │   ├── songs.db
+│   │   └── *.sql
+│   │
+│   ├── movies/
+│   │   ├── movies.db
+│   │   └── *.sql
+│   │
+│   └── fiftyville/
+│       ├── fiftyville.db
+│       ├── log.sql
+│       └── answers.txt
+│
 ├── Week 8/
 ├── Week 9/
 │
 └── Final Project/
 ```
+
+*Note: The Week 7 structure is representative. Keep the actual filenames and folders from your Codespace.*
 
 ---
 
@@ -411,14 +419,11 @@ The program checks whether a credit card number is valid and identifies the card
 
 Implemented a program that calculates the reading grade level of a text using the Coleman-Liau index.
 
-The program counts letters, words, and sentences before applying the formula:
-
 **Coleman-Liau Index:**
 
 `index = 0.0588 × L - 0.296 × S - 15.8`
 
 Where:
-
 - `L` = Average number of letters per 100 words.
 - `S` = Average number of sentences per 100 words.
 
@@ -527,6 +532,132 @@ All five problem sets were uploaded through CS50 Submit50.
 
 ---
 
+## Week 7 – SQL
+
+**Status:** ✅ Completed
+
+Week 7 introduces SQL (Structured Query Language) and relational databases. This week focuses on retrieving, filtering, sorting, joining, and analyzing structured data using SQLite.
+
+### Problem Sets
+
+| Problem Set | Description | Status |
+|---|---|---|
+| Songs | Analyze a music database using SQL queries | ✅ Completed |
+| Movies | Retrieve and analyze movie, actor, director, and rating information from a relational database | ✅ Completed |
+| Fiftyville | Investigate a fictional theft using SQL queries and relational database analysis | ✅ Completed |
+
+### 1. Songs
+
+**Folder:** `songs/`
+
+Worked with a music database to investigate information about songs and artists using SQL queries.
+
+**Key Concepts Learned:**
+- SQL fundamentals
+- `SELECT`
+- `FROM`
+- `WHERE`
+- `ORDER BY`
+- `LIMIT`
+- Aggregate functions
+- Filtering and sorting records
+- SQLite database exploration
+
+### 2. Movies
+
+**Folder:** `movies/`
+
+Analyzed a movie database containing information about movies, people, directors, ratings, and stars.
+
+Used SQL queries to retrieve information and connect related records across multiple tables.
+
+**Key Concepts Learned:**
+- Relational databases
+- Primary and foreign keys
+- `JOIN`
+- `INNER JOIN`
+- `COUNT()`
+- `AVG()`
+- `LIKE`
+- `GROUP BY`
+- `ORDER BY`
+- Subqueries
+- Database relationships
+- Data aggregation and filtering
+
+### 3. Fiftyville
+
+**Folder:** `fiftyville/`
+
+Solved a fictional theft investigation by analyzing a SQLite database containing crime reports, interviews, bakery security logs, ATM transactions, phone calls, flights, and passenger records.
+
+Used a systematic investigation process to identify the thief, their destination, and their accomplice.
+
+**Final Investigation Results:**
+
+| Question | Answer |
+|---|---|
+| Who was the thief? | Bruce |
+| Where did the thief escape to? | New York City |
+| Who was the accomplice? | Robin |
+
+**Key Concepts Learned:**
+- Exploring database schemas
+- Investigating structured datasets
+- Filtering records using multiple conditions
+- Joining multiple relational tables
+- Matching phone numbers with people
+- Analyzing bank transactions
+- Searching flight and passenger records
+- Using SQL queries to connect evidence
+- Logical problem solving through data analysis
+
+**Important Files:**
+
+| File | Purpose |
+|---|---|
+| `fiftyville.db` | SQLite database containing investigation records |
+| `log.sql` | Records the SQL queries used during the investigation |
+| `answers.txt` | Contains the final investigation answers |
+
+### Week 7 – Verification and Submission
+
+**Fiftyville Check50 Results:**
+
+| Test | Result |
+|---|---|
+| `log.sql` and `answers.txt` exist | ✅ Passed |
+| Log file contains SELECT queries | ✅ Passed |
+| Mystery solved | ✅ Passed |
+
+**Fiftyville Check50:** 3/3 tests passed.
+
+**Submission:** Successfully uploaded through CS50 Submit50.
+
+The submission included:
+- `log.sql`
+- `answers.txt`
+
+The database file `fiftyville.db` was correctly excluded from the submission.
+
+### Week 7 – Tools and Technologies Used
+
+- SQL
+- SQLite
+- Relational Databases
+- SQL Joins
+- Aggregate Functions
+- Subqueries
+- Database Schema Exploration
+- CS50 Check50
+- CS50 Submit50
+- GitHub Codespaces
+- VS Code
+- Linux Command Line
+- Git and GitHub
+
+---
+
 ## Skills Covered
 
 ### Programming
@@ -534,6 +665,7 @@ All five problem sets were uploaded through CS50 Submit50.
 - Scratch Programming
 - C Programming
 - Python Programming
+- SQL
 - Variables and Data Types
 - Conditional Statements
 - Loops and Functions
@@ -561,6 +693,10 @@ All five problem sets were uploaded through CS50 Submit50.
 - Pattern Matching
 - DNA Profiling
 - Algorithm Design
+- Relational Databases
+- SQL Queries
+- Database Joins
+- Data Analysis
 
 ### Tools and Development
 
@@ -569,6 +705,7 @@ All five problem sets were uploaded through CS50 Submit50.
 - VS Code
 - Linux Command Line
 - GCC Compiler
+- SQLite
 - CS50 Check50
 - CS50 Submit50
 - Style50
@@ -582,7 +719,7 @@ This repository follows the coursework of **Harvard University's CS50x 2026**.
 
 Course Website:
 
-https://cs50.harvard.edu/x/
+[https://cs50.harvard.edu/x/](https://cs50.harvard.edu/x/)
 
 ---
 
@@ -590,6 +727,5 @@ https://cs50.harvard.edu/x/
 
 **Kartik Gaikwad**
 
-- GitHub: https://github.com/Kartik18I
-- LinkedIn: https://www.linkedin.com/in/kartik-gaikwad-6260ab294
-
+- GitHub: [https://github.com/Kartik18I](https://github.com/Kartik18I)
+- LinkedIn: [https://www.linkedin.com/in/kartik-gaikwad-6260ab294](https://www.linkedin.com/in/kartik-gaikwad-6260ab294)
