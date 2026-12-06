@@ -1,0 +1,31 @@
+Question 1: If songs.db contains the top 100 songs of one listener from 2018,
+how would you characterize their Audio Aura?
+
+Based on the database calculations:
+
+Average Energy: 0.6591
+
+Average Valence: 0.4844
+
+Average Danceability: 0.7165
+
+I would characterize this listener as someone who enjoys moderately energetic and
+highly danceable music. Their average valence is approximately 0.48, suggesting a
+relatively balanced emotional tone rather than a strong preference for either very
+happy or very sad music. Overall, their Audio Aura would be energetic, rhythmic,
+and emotionally balanced.
+
+Question 2: Why might this calculation not be very representative of the listener?
+What better ways of calculating this aura would you propose?
+
+Calculating an Audio Aura using only the average energy, valence, and danceability
+of the top 100 songs might not accurately represent a listener because it treats
+every song equally, regardless of how frequently or how long the listener played it.
+It also ignores changes in musical preferences over time, different moods, genres,
+and listening situations.
+
+A better approach would be to consider the number of times each song was played and
+the total listening duration. Spotify could also give more importance to recently
+played songs, analyze different genres and listening patterns, and identify variations
+in mood throughout the year. Combining these factors would provide a more accurate and
+personalized representation of the listener's Audio Aura.
