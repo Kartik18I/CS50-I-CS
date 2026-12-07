@@ -2,7 +2,7 @@
 
 ![Course](https://img.shields.io/badge/Harvard-CS50x%202026-red)
 ![Language](https://img.shields.io/badge/Language-C%20%7C%20Python%20%7C%20SQL-blue)
-![Progress](https://img.shields.io/badge/Progress-Week%207%20Completed-brightgreen)
+![Progress](https://img.shields.io/badge/Progress-Week%208%20Completed-brightgreen)
 
 ## About
 
@@ -26,7 +26,7 @@ My goal is to develop a strong foundation in Computer Science, Software Engineer
 | Week 5 | Data Structures | ✅ Completed |
 | Week 6 | Python | ✅ Completed |
 | Week 7 | SQL | ✅ Completed |
-| Week 8 | HTML, CSS, JavaScript | ⬜ Pending |
+| Week 8 | HTML, CSS, JavaScript | ✅ Completed |
 | Week 9 | Flask | ⬜ Pending |
 | Final Project | Capstone Project | ⬜ Pending |
 
@@ -126,6 +126,18 @@ CS50-I-CS/
 │       └── answers.txt
 │
 ├── Week 8/
+│   ├── trivia/
+│   │   ├── index.html
+│   │   └── styles.css
+│   │
+│   └── homepage/
+│       ├── index.html
+│       ├── about.html
+│       ├── projects.html
+│       ├── interests.html
+│       ├── styles.css
+│       └── specification.txt
+│
 ├── Week 9/
 │
 └── Final Project/
@@ -658,6 +670,116 @@ The database file `fiftyville.db` was correctly excluded from the submission.
 
 ---
 
+---
+
+## Week 8 – HTML, CSS, JavaScript
+
+**Status:** ✅ Completed
+
+Week 8 introduces web development fundamentals using HTML, CSS, JavaScript and Bootstrap. This week focuses on building interactive, responsive websites and understanding how frontend technologies work together.
+
+### Problem Sets
+
+| Problem Set | Description | Status |
+|---|---|---|
+| Trivia | Build an interactive trivia webpage with multiple-choice and free-response questions | ✅ Submitted |
+| Homepage | Build a responsive personal homepage using HTML, CSS, JavaScript and Bootstrap | ✅ Submitted |
+
+### 1. Trivia
+
+**Folder:** `trivia/`
+
+Created an interactive trivia webpage featuring multiple-choice and free-response questions.
+
+**Features:**
+- Multiple-choice questions with correct and incorrect answer feedback.
+- Free-response question with answer validation.
+- JavaScript-based interaction.
+- CSS styling for visual feedback.
+
+**Key Concepts Learned:**
+- HTML page structure
+- CSS styling
+- JavaScript event listeners
+- DOM manipulation
+- Conditional statements
+- User input validation
+- Changing element styles dynamically
+
+### 2. Homepage
+
+**Folder:** `homepage/`
+
+Developed a personal portfolio website titled **My Digital Space**, featuring four interconnected pages.
+
+**Website Pages:**
+
+| Page | Description |
+|---|---|
+| Home | Introduction and welcome page |
+| About | Academic background and technical interests |
+| Projects | Overview of engineering and development projects |
+| Interests | Personal interests and learning philosophy |
+
+**Key Features:**
+- Four interconnected HTML pages.
+- Responsive navigation bar using Bootstrap.
+- Responsive project cards using Bootstrap grid layouts.
+- Custom dark-themed CSS design.
+- Interactive random fact generator using JavaScript.
+- Shared stylesheet across all pages.
+- Mobile-friendly layout.
+
+**Key Concepts Learned:**
+- HTML5 semantic elements
+- CSS selectors and properties
+- Flexbox layouts
+- CSS transitions and hover effects
+- Bootstrap 5.3.8
+- Responsive web design
+- JavaScript variables and arrays
+- DOM manipulation
+- Event listeners
+- Random number generation using `Math.random()`
+- Updating webpage content dynamically
+
+### Week 8 – Verification and Submission
+
+**Homepage HTML Validation:**
+
+| Validation | Result |
+|---|---|
+| index.html | ✅ No errors or warnings |
+| about.html | ✅ No errors or warnings |
+| projects.html | ✅ No errors or warnings |
+| interests.html | ✅ No errors or warnings |
+
+**Submission Status:**
+
+| Problem Set | Submit50 |
+|---|---|
+| Trivia | ✅ Submitted |
+| Homepage | ✅ Submitted |
+
+Both Week 8 problem sets were uploaded through CS50 Submit50.
+
+### Week 8 – Tools and Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5.3.8
+- DOM Manipulation
+- Python HTTP Server
+- W3C HTML Validator
+- CS50 Submit50
+- GitHub Codespaces
+- VS Code
+- Linux Command Line
+- Git and GitHub
+
+---
+
 ## Skills Covered
 
 ### Programming
@@ -674,6 +796,9 @@ The database file `fiftyville.db` was correctly excluded from the submission.
 - Pointers and Memory Management
 - File Handling
 - Command-Line Arguments
+- HTML5
+- CSS3
+- JavaScript
 
 ### Computer Science Fundamentals
 
@@ -697,6 +822,9 @@ The database file `fiftyville.db` was correctly excluded from the submission.
 - SQL Queries
 - Database Joins
 - Data Analysis
+- DOM Manipulation
+- Event-Driven Programming
+- Responsive Web Design
 
 ### Tools and Development
 
@@ -710,7 +838,9 @@ The database file `fiftyville.db` was correctly excluded from the submission.
 - CS50 Submit50
 - Style50
 - Make and Makefiles
-
+- Bootstrap
+- W3C HTML Validator
+- Python HTTP Server
 ---
 
 ## Acknowledgements
