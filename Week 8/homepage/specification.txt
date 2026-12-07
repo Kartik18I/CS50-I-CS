@@ -1,0 +1,38 @@
+HTML Tags Used:
+1. a
+2. article
+3. button
+4. div
+5. footer
+6. h1
+7. h2
+8. li
+9. link
+10. main
+11. meta
+12. nav
+13. p
+14. script
+15. section
+16. span
+17. ul
+
+CSS Properties Used:
+1. background-color
+2. color
+3. font-family
+4. margin
+5. padding
+6. display
+7. flex-direction
+8. justify-content
+9. align-items
+10. border-radius
+11. transition
+12. transform
+
+JavaScript:
+JavaScript is used to create a random fact generator on the Interests page. When the user clicks the button, a randomly selected fact is displayed.
+
+Bootstrap:
+Bootstrap 5.3.8 is used for responsive navigation, buttons, containers, and grid layouts.

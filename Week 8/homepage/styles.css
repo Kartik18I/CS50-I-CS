@@ -1,0 +1,105 @@
+
+/* General styling */
+body {
+    background-color: #0b1120;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #111c32;
+    padding: 18px;
+}
+
+.navbar-brand {
+    color: #38bdf8;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.nav-link {
+    color: #cbd5e1;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #38bdf8;
+}
+
+/* Home introduction */
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.subtitle {
+    color: #38bdf8;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 70px);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+.intro {
+    color: #cbd5e1;
+    max-width: 650px;
+    line-height: 1.8;
+}
+
+/* Buttons */
+.btn {
+    margin-top: 15px;
+    margin-right: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #111c32;
+    padding: 20px;
+    color: #94a3b8;
+}
+
+
+.project-card {
+    background-color: #111c32;
+    border: 1px solid #263650;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card h2 {
+    color: #38bdf8;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.project-tag {
+    color: #38bdf8;
+    font-size: 13px;
+    font-weight: bold;
+}

@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <title>Interests | My Digital Space</title>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">My Digital Space</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="interests.html">Interests</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <p class="subtitle">BEYOND THE CLASSROOM</p>
+        <h1 class="mb-4">My Interests</h1>
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+                <article class="project-card">
+                    <h2>Robotics & Electronics</h2>
+                    <p>
+                        I enjoy experimenting with microcontrollers,
+                        motors, sensors and electronic circuits to
+                        understand how intelligent machines work.
+                    </p>
+                </article>
+            </div>
+
+            <div class="col-md-6">
+                <article class="project-card">
+                    <h2>3D Design & Printing</h2>
+                    <p>
+                        I like transforming digital designs into
+                        physical objects through CAD modelling,
+                        prototyping and 3D printing.
+                    </p>
+                </article>
+            </div>
+
+            <div class="col-md-6">
+                <article class="project-card">
+                    <h2>Programming</h2>
+                    <p>
+                        Learning programming helps me combine
+                        software with engineering. I am exploring
+                        C, Python, SQL, HTML, CSS and JavaScript.
+                    </p>
+                </article>
+            </div>
+
+            <div class="col-md-6">
+                <article class="project-card">
+                    <h2>Fitness & Running</h2>
+                    <p>
+                        Fitness and running are important parts
+                        of my routine. I enjoy challenging myself,
+                        staying consistent and improving over time.
+                    </p>
+                </article>
+            </div>
+
+        </div>
+
+
+<section class="mt-5">
+    <h2>My Learning Philosophy</h2>
+
+    <p class="intro">
+        Stay curious, keep experimenting and never stop learning.
+    </p>
+
+    <button id="factButton" class="btn btn-primary">
+        Show a Random Fact
+    </button>
+
+    <p id="factDisplay" class="intro mt-3">
+        Click the button to discover something about my interests!
+    </p>
+</section>
+
+    </main>
+
+    <footer class="text-center">
+        <p>Built with HTML, CSS, JavaScript and Bootstrap.</p>
+        <p>&copy; 2026 My Digital Space</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    const facts = [
+        "I enjoy building robotics projects.",
+        "I use 3D printing to turn digital designs into physical objects.",
+        "I am learning programming through CS50x.",
+        "I enjoy combining mechanical engineering with electronics.",
+        "Fitness and running help me stay disciplined."
+    ];
+
+    document.querySelector("#factButton").addEventListener("click", function() {
+        const randomIndex = Math.floor(Math.random() * facts.length);
+
+        document.querySelector("#factDisplay").textContent = facts[randomIndex];
+    });
+</script>
+
+</body>
+</html>
