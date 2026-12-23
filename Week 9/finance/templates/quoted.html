@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Quoted
+{% endblock %}
+
+{% block main %}
+    <h2>{{ stock.name }} ({{ stock.symbol }})</h2>
+
+    <p>
+        Current price: <strong>{{ stock.price | usd }}</strong>
+    </p>
+
+    <a href="/quote" class="btn btn-primary">
+        Quote Another Stock
+    </a>
+{% endblock %}
